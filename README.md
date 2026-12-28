@@ -131,6 +131,9 @@ Currently, I'm focused on strengthening my foundations in machine learning, cont
 
 ## 🤝 Where I've Contributed
 
+<img align="right" width="340" src="assets/pie.svg" alt="Pie chart of merged PRs by project">
+
+<!-- TABLE:START -->
 | Organization / Project | Merged PRs |
 |---|---|
 | [Truxify](https://github.com/KanishJebaMathewM/Truxify) | 25 |
@@ -141,12 +144,15 @@ Currently, I'm focused on strengthening my foundations in machine learning, cont
 | [TermUI](https://github.com/Karanjot786/TermUI) | 3 |
 | [Amplitron](https://github.com/sudip-mondal-2002/Amplitron) | 3 |
 | [GitVerse](https://github.com/nisshchayarathi/gitverse-nextjs) | 2 |
-| [Google ADK](https://github.com/google/adk-python) | 1 |
-| [FOSSASIA visdom-dev](https://github.com/fossasia/visdom-dev) | 1 |
-| [CodeVibe](https://github.com/JiyaBatra/CODEVIBE-) | 1 |
 | [Checkora](https://github.com/Checkora/Checkora) | 1 |
+| [FOSSASIA visdom-dev](https://github.com/fossasia/visdom-dev) | 1 |
+| [Google ADK](https://github.com/google/adk-python) | 1 |
+| [CodeVibe](https://github.com/JiyaBatra/CODEVIBE-) | 1 |
 | [AegisAI](https://github.com/SdSarthak/AegisAI) | 1 |
 | **Total** | **84** |
+<!-- TABLE:END -->
+
+<br clear="all">
 
 <hr>
 
@@ -258,7 +264,7 @@ Currently, I'm focused on strengthening my foundations in machine learning, cont
 ## 🔝 Top Contributed Repos
 
 <p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=YASHcode-IIITV&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos">
+  <img src="assets/top-repos.svg" alt="Top Contributed Repos">
 </p>
 
 <hr>
