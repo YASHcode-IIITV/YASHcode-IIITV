@@ -145,11 +145,12 @@ Currently, I'm focused on strengthening my foundations in machine learning, cont
 | [Amplitron](https://github.com/sudip-mondal-2002/Amplitron) | 3 |
 | [GitVerse](https://github.com/nisshchayarathi/gitverse-nextjs) | 2 |
 | [Checkora](https://github.com/Checkora/Checkora) | 1 |
+| [visdom](https://github.com/fossasia/visdom) | 1 |
 | [FOSSASIA visdom-dev](https://github.com/fossasia/visdom-dev) | 1 |
 | [Google ADK](https://github.com/google/adk-python) | 1 |
 | [CodeVibe](https://github.com/JiyaBatra/CODEVIBE-) | 1 |
 | [AegisAI](https://github.com/SdSarthak/AegisAI) | 1 |
-| **Total** | **84** |
+| **Total** | **85** |
 <!-- TABLE:END -->
 
 <br clear="all">
