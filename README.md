@@ -143,14 +143,14 @@ Currently, I'm focused on strengthening my foundations in machine learning, cont
 | [100 Days 100 Web Projects](https://github.com/dhairyagothi/100_days_100_web_project) | 4 |
 | [TermUI](https://github.com/Karanjot786/TermUI) | 3 |
 | [Amplitron](https://github.com/sudip-mondal-2002/Amplitron) | 3 |
+| [visdom](https://github.com/fossasia/visdom) | 2 |
 | [GitVerse](https://github.com/nisshchayarathi/gitverse-nextjs) | 2 |
 | [Checkora](https://github.com/Checkora/Checkora) | 1 |
-| [visdom](https://github.com/fossasia/visdom) | 1 |
 | [FOSSASIA visdom-dev](https://github.com/fossasia/visdom-dev) | 1 |
 | [Google ADK](https://github.com/google/adk-python) | 1 |
 | [CodeVibe](https://github.com/JiyaBatra/CODEVIBE-) | 1 |
 | [AegisAI](https://github.com/SdSarthak/AegisAI) | 1 |
-| **Total** | **85** |
+| **Total** | **86** |
 <!-- TABLE:END -->
 
 <br clear="all">
